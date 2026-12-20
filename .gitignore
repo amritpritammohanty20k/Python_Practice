@@ -1,0 +1,12 @@
+# Python Vertual Enviroment
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Enviroment Variable and  secrets
+.env
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
